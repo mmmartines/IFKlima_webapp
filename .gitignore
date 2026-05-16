@@ -1,0 +1,28 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Eclipse
+.settings/
+.classpath
+.project
+.metadata/
+bin/
+build/
+Servers/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Web
+WebContent/WEB-INF/classes/
+WebContent/planilhas/*.pdf
+WebContent/planilhas/*.xlsx
+WebContent/planilhas/*.ods
